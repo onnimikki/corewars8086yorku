@@ -2,4 +2,4 @@ This is a variant of the original CoreWars 8086.  My objective is to streamline 
 
 AI was used in two elements of the project:
 1. UML diagram file creation
-2. Creation of pom.xml for maven builds
+2. Creation of pom.xml for maven builds (to be included in a future synch of repo)
