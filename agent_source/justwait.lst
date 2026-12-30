@@ -1,0 +1,3 @@
+     1                                  BITS 16          ; or USE16
+     2                                  loop:
+     3 00000000 EBFE                    	jmp loop
